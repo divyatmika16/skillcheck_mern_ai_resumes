@@ -1,0 +1,98 @@
+/* .sideBar{
+    flex: 0.2;
+    background-color: #0b0b5a;
+    color: white;
+    height: 100vh;
+    flex-shrink: 0;
+}
+
+.sideBarIcon{
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.sideBarTopContent{
+    font-size: 26px;
+}
+
+.sideBarOptionsBlock{
+    margin-top: 30px;
+
+}
+
+
+.sideBarOption{
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 22px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+}
+
+.selectedOption{
+    background-color: rgb(72, 72, 222);
+
+} */
+/* MAIN NAVBAR CONTAINER */
+.sideBar {
+    width: 100%;
+    height: 70px;
+    background-color: #0b0b5a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* LOGO + NAME */
+.sideBarIcon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sideBarTopContent {
+    font-size: 30px;
+    font-weight: 600;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* MENU OPTIONS CONTAINER */
+.sideBarOptionsBlock {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* INDIVIDUAL MENU ITEM */
+.sideBarOption {
+    padding: 8px 14px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.sideBarOption:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ACTIVE / SELECTED MENU */
+.selectedOption {
+    background-color: rgb(72, 72, 222);
+}
